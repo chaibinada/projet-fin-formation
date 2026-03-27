@@ -57,7 +57,7 @@ function Register() {
             }
           />
           <input
-            type="text"
+            type="password"
             class="form-control"
             name="Password"
             placeholder="Password" id="placeholder"

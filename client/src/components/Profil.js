@@ -99,7 +99,11 @@ function Profil({productlist, ping, setping}) {
           </tr>
         ))}
     </table>
-     <div style={{display:"flex", justifyContent:"center"}}>
+    
+  </div>
+)}
+
+ <div style={{display:"flex", justifyContent:"center"}}>
      <button id="book" style={{marginBottom:"30px", marginTop:"40px", height:"50px"}}
         onClick={() => {
           dispatch(logout());
@@ -109,10 +113,6 @@ function Profil({productlist, ping, setping}) {
         logout
       </button>
 </div>
-  </div>
-)}
-
-
 
 
 

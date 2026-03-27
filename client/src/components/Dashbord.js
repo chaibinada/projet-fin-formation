@@ -33,9 +33,12 @@ ChartJS.register(
 function AdminDashboard() {
   const navigate = useNavigate();
   const dispatch = useDispatch();
+
   const booking=useSelector((state)=>state.booking.bookinglist);
   const service=useSelector((state)=>state.service.servicelist);
   const product= useSelector((state)=>state.product.productlist);
+  const cmd= useSelector((state)=>state.commande.commandelist);
+
   const data = {
     labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
     datasets: [
@@ -61,7 +64,7 @@ function AdminDashboard() {
   };
 
 
-  const [section, setSection] = useState("products");
+  const [section, setSection] = useState("");
   const [showForm, setShowForm] = useState(false);
 
   return (
@@ -180,9 +183,6 @@ function AdminDashboard() {
     {section === "reservations" && "Reservations"}
     {section === "orders" && "Orders"}
   </h2>
-
-
-  
 </div>
 
   <table>

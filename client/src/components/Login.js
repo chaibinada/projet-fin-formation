@@ -33,7 +33,7 @@ function Login() {
             onChange={(e) => setlogin({ ...login, email: e.target.value })}
           />
           <input
-            type="text"
+            type="password"
             class="form-control"
             name="Password" id="placeholder"
             placeholder="Password"

@@ -37,6 +37,16 @@ const initialState = {
   status: null,
 };
 
+//get all users
+export const getusers = createAsyncThunk("user/get", async () => {
+  try {
+    let result = await axios.get(`http://localhost:5000/user`);
+    return result.data
+  } catch (error) {
+    console.log(error)
+  }
+})
+
 export const userSlice = createSlice({
   name: "user",
   initialState,

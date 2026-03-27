@@ -111,5 +111,16 @@ router.put("/:id", async(req, res) => {
 })
 
 
+///get all users
+router.get("/", async (req, res) => {
+    try {
+        let result = await User.find();           // Fetch all users
+        res.send({ users: result, msg: "all users" });  // Send response with list of users
+    } catch (error) {
+        console.log(error);
+    }
+});
+
+
 
 module.exports = router;
